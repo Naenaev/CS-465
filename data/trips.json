@@ -1,0 +1,32 @@
+[
+  {
+    "code": "GR001",
+    "name": "Gale Reef",
+    "length": "5 days",
+    "start": "2026-03-15T00:00:00.000Z",
+    "resort": "Gale Reef Resort",
+    "perPerson": "$1,200",
+    "image": "images/reef1.jpg",
+    "description": "Gale Reef: Sed et augue lorem. In sit amet placerat arcu. Mauris volutpat ipsum ac justo mollis vel vestibulum orci gravida."
+  },
+  {
+    "code": "DR002",
+    "name": "Dawson's Reef",
+    "length": "7 days",
+    "start": "2026-04-05T00:00:00.000Z",
+    "resort": "Dawson's Reef Resort",
+    "perPerson": "$1,800",
+    "image": "images/reef2.jpg",
+    "description": "Dawson's Reef: Integer magna leo, posuere et dignissim vitae. Nunc nisi mi, elementum sit amet aliquet quis, tristique quis nisl."
+  },
+  {
+    "code": "CR003",
+    "name": "Claire's Reef",
+    "length": "6 days",
+    "start": "2026-05-10T00:00:00.000Z",
+    "resort": "Claire's Reef Resort",
+    "perPerson": "$1,500",
+    "image": "images/reef3.jpg",
+    "description": "Claire's Reef: Donec sed felis risus. Nulla facilisi. Donec a orci tellus, et auctor odio. Fusce ac orci nibh."
+  }
+]
